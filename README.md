@@ -11,9 +11,9 @@
   <img src="img/settings_screen.png" width="200" />
 </p>
 
-<h2> Description </h2>
+<h2> الوصف </h2>
 
-This app saves your Android device`s notifications and allows you not to miss notifications that are accidentally deleted or that are deleted by the apps themselves. Feel free to recommend new features.
+يحفظ هذا التطبيق إشعارات جهاز Android، لتتمكن من الرجوع إلى الإشعارات التي حذفتها عن طريق الخطأ أو التي أزالتها التطبيقات. نرحب باقتراحاتكم للميزات الجديدة. الإصدار الحالي: <a href="https://github.com/hacker000m7-svg/notification/releases/tag/1.0">1.0</a>.
 
 <h2>📲 Features</h2>
 
@@ -43,7 +43,7 @@ This project use <a href="https://github.com/PhilJay/MPAndroidChart">MPAndroidCh
     <a href="https://play.google.com/store/apps/details?id=com.alftendev.notlistener">
         <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" width="240" height="80">
     </a>
-    <a href="https://github.com/Alfio010/notification-listener-android/releases/latest">
+    <a href="https://github.com/hacker000m7-svg/notification/releases/tag/1.0">
         <img src="img/get-it-on-github.png" alt="Get it on GitHub" width="240" height="80">
     </a>
 </p>
