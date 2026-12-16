@@ -1,6 +1,6 @@
 ﻿# Notifications Recovery
 
- ![primo_piano.png](img/primo_piano.png)
+ ![Notifications Recovery](img/primo_piano%20(playstore%20size).png)
 
 <br>
 
@@ -43,7 +43,7 @@ This project use <a href="https://github.com/PhilJay/MPAndroidChart">MPAndroidCh
     <a href="https://play.google.com/store/apps/details?id=com.alftendev.notlistener">
         <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" width="240" height="80">
     </a>
-    <a href="https://github.com/Alfio010/notification-listener-android/releases/latest">
+    <a href="https://github.com/hacker000m7-svg/notification/releases/latest">
         <img src="img/get-it-on-github.png" alt="Get it on GitHub" width="240" height="80">
     </a>
 </p>
