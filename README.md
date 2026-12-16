@@ -1,6 +1,4 @@
-﻿# Notifications Recovery
-
- ![primo_piano.png](img/primo_piano.png)
+﻿# استعادة الإشعارات
 
 <br>
 
@@ -15,35 +13,29 @@
 
 يحفظ هذا التطبيق إشعارات جهاز Android، لتتمكن من الرجوع إلى الإشعارات التي حذفتها عن طريق الخطأ أو التي أزالتها التطبيقات. نرحب باقتراحاتكم للميزات الجديدة. الإصدار الحالي: <a href="https://github.com/hacker000m7-svg/notification/releases/tag/1.0">1.0</a>.
 
-<h2>📲 Features</h2>
+<h2>📲 المميزات</h2>
 
-- **✅ Save Notifications** – Automatically stores notifications received on your Android device.  
-- **🔍 Search Notifications** – Easily find past notifications using keywords.  
-- **📂 Organized History** – View notifications grouped by apps for better readability.  
-- **🕒 Detailed Log** – See timestamps, app names, and notification content.  
-- **📊 Graphs** – See some notifications' stats from graph.  
-- **🔔 See Deleted Notifications** – See notifications that were accidentally or automatically deleted.  
-- **🌓 Dark Mode** – Enjoy a sleek UI with dark mode support.
-- **🔒 Secure Access** – Enable password or fingerprint authentication to access the app.
+- **✅ حفظ الإشعارات** – حفظ الإشعارات التي تصلك على جهاز Android تلقائياً.
+- **🔍 البحث في الإشعارات** – العثور على الإشعارات السابقة باستخدام الكلمات المفتاحية.
+- **📂 سجل منظم** – عرض الإشعارات مجمّعة حسب التطبيقات لتسهيل قراءتها.
+- **🕒 سجل مفصل** – الاطلاع على الوقت واسم التطبيق ومحتوى الإشعار.
+- **📊 مخططات** – عرض إحصاءات الإشعارات في مخططات.
+- **🔔 عرض الإشعارات المحذوفة** – مراجعة الإشعارات التي حُذفت بالخطأ أو أزالتها التطبيقات.
+- **🌓 الوضع الداكن** – استخدام الواجهة بالوضع الداكن.
+- **🔒 وصول آمن** – حماية الوصول إلى التطبيق بكلمة مرور أو ببصمة الإصبع.
 
-<h2> Requirements </h2>
+<h2> المتطلبات </h2>
 
-* Android 7.0+
+* Android 7.0 أو أحدث
 
-<h2> Info </h2>
+<h2> معلومات </h2>
 
-This project use <a href="https://github.com/PhilJay/MPAndroidChart">MPAndroidChart</a> that is licensed under <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache LICENSE-2.0</a>
+يستخدم هذا المشروع مكتبة <a href="https://github.com/PhilJay/MPAndroidChart">MPAndroidChart</a> المرخصة بموجب <a href="http://www.apache.org/licenses/LICENSE-2.0">رخصة Apache 2.0</a>.
 
-<h2> Download </h2>
+<h2> التنزيل </h2>
 
 <p align="center">
-    <a href="https://apt.izzysoft.de/fdroid/index/apk/com.alftendev.notlistener">
-        <img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" width="240" height="80">
-    </a>
-    <a href="https://play.google.com/store/apps/details?id=com.alftendev.notlistener">
-        <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" width="240" height="80">
-    </a>
     <a href="https://github.com/hacker000m7-svg/notification/releases/tag/1.0">
-        <img src="img/get-it-on-github.png" alt="Get it on GitHub" width="240" height="80">
+        <img src="img/get-it-on-github.png" alt="تنزيل الإصدار 1.0" width="240" height="80">
     </a>
 </p>
